@@ -1,0 +1,20 @@
+{
+  "name": "our-private-space-backend",
+  "version": "1.0.0",
+  "description": "Private Secure Real-Time Backend for Our Private Space Couple App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "Our Private Space Team",
+  "license": "MIT"
+}
