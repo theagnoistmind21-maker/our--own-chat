@@ -11,6 +11,11 @@ const fs = require('fs');
 const sqlite3 = require('sqlite3').verbose();
 
 const app = express();
+
+// Add this route
+app.get("/", (req, res) => {
+    res.send("Chat server is running");
+});
 const server = http.createServer(app);
 const wss = new WebSocket.Server({ server });
 
